@@ -26,7 +26,7 @@ mockbukkit = "3.88.1"
 # ── 构建期质量工具（作为 Gradle 插件应用，不进产物）────────────────────────────
 spotbugs-gradle-plugin = "6.0.26"
 ktlint-gradle = "14.2.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 shadow = "8.3.11"
 sponge-gradle = "2.3.0"
 foojay-resolver = "0.10.0"
